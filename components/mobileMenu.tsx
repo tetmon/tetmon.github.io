@@ -27,7 +27,7 @@ const Menu = ({ showMenu }: { showMenu: boolean }) => {
               </a> */}
               {/* <a href="/careers"><li className='border-b border-[#e7eaee] py-5 text-base font-medium text-gray-700'>FAQ</li></a> */}
               <a href="/blog"><li className={`${DINish.className} border-b border-[#e7eaee] py-5 px-8 text-lg font-semibold `}>Blog</li></a>
-              <a href="/about"><li className={`${DINish.className} border-b border-[#e7eaee] py-5 px-8 text-lg font-semibold `}>About</li></a>
+              <a href="/about"><li className={`${DINish.className} border-b border-[#e7eaee] py-5 px-8 text-lg font-semibold `}>About us</li></a>
             </ul>
           </nav>
         </div>

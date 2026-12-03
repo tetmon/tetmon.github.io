@@ -31,7 +31,7 @@ const Navbar = () => {
         </a>
         <nav className='hidden gap-8 md:flex'>
           <a href="/blog" className={`${DINish.className} rounded-xl border border-transparent px-2 py-1 font-semibold text-base ${isWhite ? 'text-white' : 'text-primary'} hover:border-gray-600`}>Blog</a>
-          <a href="/about" className={`${DINish.className} rounded-xl border border-transparent px-2 py-1 font-semibold text-base ${isWhite ? 'text-white' : 'text-primary'} hover:border-gray-600`}>About</a>
+          <a href="/about" className={`${DINish.className} rounded-xl border border-transparent px-2 py-1 font-semibold text-base ${isWhite ? 'text-white' : 'text-primary'} hover:border-gray-600`}>About us</a>
         </nav>
         <div className='flex gap-2'>
           <Menu />

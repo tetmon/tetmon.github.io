@@ -17,7 +17,7 @@ const Menu = ({ showMenu }: { showMenu?: boolean }) => {
           <nav>
             <ul className="flex flex-col pt-5 max-w-[80%] mx-auto">
               <a href="/blog"><li className={`${DINish.className} border-b border-[#15485a] py-5 text-lg font-semibold text-white`}>Blog</li></a>
-              <a href="/about"><li className={`${DINish.className} border-b border-[#15485a] py-5 text-lg font-semibold text-white`}>About</li></a>
+              <a href="/about"><li className={`${DINish.className} border-b border-[#15485a] py-5 text-lg font-semibold text-white`}>About us</li></a>
             </ul>
           </nav>
         </div>
